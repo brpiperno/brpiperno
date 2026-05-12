@@ -21,36 +21,15 @@
       </div>
       <section>
         <h2>Technical Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h3>Languages</h3>
             <p>
-              Python, JavaScript, TypeScript, C, C++, Java, SQL, R, HTML, CSS
+              <b>Languages: </b>Python, JavaScript, TypeScript, C, C++, Java, SQL, R, HTML, CSS
             </p>
-          </div>
-          <div class="skill-category">
-            <h3>Frameworks</h3>
-            <p>Node.js, Express, React, Playwright, QT, WPF, OpenGL</p>
-          </div>
-          <div class="skill-category">
-            <h3>Databases</h3>
-            <p>PostgreSQL, MySQL, MongoDB, DynamoDB</p>
-          </div>
-          <div class="skill-category">
-            <h3>Cloud & Systems</h3>
-            <p>AWS, Docker, Linux, Windows, LabStreamingLayer</p>
-          </div>
-          <div class="skill-category">
-            <h3>Tools</h3>
-            <p>Git, Jira, CI/CD, Passport, VTK, Unix scripting</p>
-          </div>
-          <div class="skill-category">
-            <h3>Life Sciences</h3>
+            <p><b>Frameworks: </b>Node.js, Express, React, Playwright, QT, WPF, OpenGL</p>
+            <p><b>Databases: </b>PostgreSQL, MySQL, MongoDB, DynamoDB</p>
+            <p><b>Cloud & Systems: </b>AWS, Docker, Linux, Windows, Git, Jira, CI/CD, Postman</p>
             <p>
-              ISO 13485, GMP, FDA CFRs, Software Validation and Verification
+              <b>Life Sciences: </b>ISO 13485, GMP, FDA CFRs, Software Validation and Verification
             </p>
-          </div>
-        </div>
       </section>
       <section>
         <h2>Education</h2>
